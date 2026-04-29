@@ -1,0 +1,31 @@
+installation:
+  version: 6.6.0
+  installDate: 2026-04-29T06:27:11.026Z
+  lastUpdated: 2026-04-29T06:27:11.026Z
+modules:
+  - name: core
+    version: 6.6.0
+    installDate: 2026-04-29T06:27:10.845Z
+    lastUpdated: 2026-04-29T06:27:10.978Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmm
+    version: 6.6.0
+    installDate: 2026-04-29T06:27:10.831Z
+    lastUpdated: 2026-04-29T06:27:10.979Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmb
+    version: v1.7.0
+    installDate: 2026-04-29T06:27:10.960Z
+    lastUpdated: 2026-04-29T06:27:11.026Z
+    source: external
+    npmPackage: bmad-builder
+    repoUrl: https://github.com/bmad-code-org/bmad-builder
+    channel: stable
+    sha: 86033fc9aeae2ca6d52c7cdb675c1f4bf17fc1c1
+ides:
+  - claude-code
+  - cursor
