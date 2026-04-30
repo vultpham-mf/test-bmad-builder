@@ -1,3 +1,0 @@
-module,skill,display-name,menu-code,description,action,args,phase,after,before,required,output-location,outputs
-Example Deploy Mod,edm-ping,Setup Example Deploy,SD,Register Example Deploy Mod (config + module-help).,configure,"setup|configure|install|{-H: headless}",anytime,,,false,{project-root}/_bmad,config and module-help
-Example Deploy Mod,edm-ping,Verify Example Deploy,VE,Confirm edm section exists and deployment instructions are current.,verify,"",anytime,,,false,,status message

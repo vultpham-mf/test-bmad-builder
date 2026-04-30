@@ -1,9 +1,0 @@
-code: edm
-name: "Example Deploy Mod"
-description: "Minimal installable BMad module for testing npx bmad-method --custom-source deployment."
-module_version: 1.0.0
-default_selected: false
-module_greeting: >
-  Example Deploy Mod is registered. Use this repo path or Git URL with
-  npx bmad-method install ... --custom-source <path-or-url>
-  to test distribution. See README.md in the package root for exact commands.
