@@ -1,0 +1,26 @@
+{
+  "name": "edm",
+  "owner": {
+    "name": ""
+  },
+  "license": "",
+  "homepage": "",
+  "repository": "",
+  "keywords": [
+    "bmad"
+  ],
+  "plugins": [
+    {
+      "name": "edm",
+      "source": "./",
+      "description": "Minimal installable BMad module for testing npx bmad-method --custom-source deployment.",
+      "version": "1.0.0",
+      "author": {
+        "name": ""
+      },
+      "skills": [
+        "./edm-ping"
+      ]
+    }
+  ]
+}
